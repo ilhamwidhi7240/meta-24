@@ -1,0 +1,28 @@
+FOTO META & ILHAM — PANDUAN PENEMPATAN
+
+Semua 52 foto dari ZIP yang kamu kirim sudah dimasukkan ke assets/images/.
+Foto dioptimalkan agar website lebih ringan saat dibuka dari HP.
+
+Pilihan yang sudah dipasang:
+- Foto utama kejutan terakhir: fotoutamakejutan.jpg
+  Foto berdua dengan buket bunga. Ini pilihan paling kuat untuk penutup karena terasa spesial dan ekspresif.
+- Awal cerita / Merpati Putih: awalkenalan3.jpg
+  Foto aktivitas Merpati Putih.
+- Awal pacaran: awalpacaran2.jpg
+  Foto selfie berdua.
+- Kenangan aktivitas bersama: jalan3.jpg dan olahraga2.jpg
+- Momen sederhana bersama: makan12.jpg
+
+Memory Puzzle memakai 10 foto:
+awalpacaran2.jpg, awalkenalan2.jpg, makan12.jpg, jalan3.jpg,
+olahraga2.jpg, selamat ulang tahun.jpg, random 3.jpg, mieayam1.jpg,
+jalan4.jpg, fotoutamakejutan.jpg.
+
+Guess Our Memories memakai:
+awalkenalan3.jpg, awalpacaran2.jpg, jalan3.jpg, makan12.jpg, olahraga2.jpg.
+
+CATATAN:
+- Semua 52 foto tetap disimpan di folder assets/images/; kamu bisa mengganti pilihan kapan saja.
+- Pertanyaan kuis tentang Merpati Putih dan tanggal jadian berdasarkan informasi yang kamu berikan.
+- Cerita spesifik di balik setiap foto belum ditambahkan jika tidak diketahui dari nama/foto, supaya website tidak mengarang kenangan.
+- Kalau ada foto yang tidak ingin ditampilkan di website publik, hapus dari assets/images/ dan pastikan tidak dipakai di birthday-data.js.

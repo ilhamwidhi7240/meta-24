@@ -1,0 +1,51 @@
+PANDUAN PERSONALISASI META'S 24TH BIRTHDAY ADVENTURE
+
+DETAIL YANG SUDAH DIISI
+- Meta berulang tahun ke-24 pada 2 Januari 2027.
+- Ilham dan Meta pertama kali saling mengenal lewat Merpati Putih.
+- Tanggal jadian: 12 November 2024.
+- Panggilan Ilham untuk Meta: "Sayang".
+- Hal yang Ilham sukai dari Meta: sering berbicara/bercerita dengannya, suka anak kecil, dan pintar.
+- Bagi Ilham, semua momen bersama Meta berkesan, terutama saat mencoba atau melakukan hal baru bersama.
+
+PANDUAN FOTO — PILIH FOTO ASLI KALIAN
+Simpan foto ke folder assets/images/. Nama file harus sama persis seperti di bawah.
+
+A. TEBAK FOTO KENANGAN (5 foto utama)
+1. kenangan-1.jpg — Foto awal kalian saling mengenal / suasana Merpati Putih. Jika tidak ada foto berdua saat itu, boleh foto kegiatan atau tempat yang mengingatkan pada masa tersebut.
+2. kenangan-2.jpg — Foto saat pertama kali mencoba kegiatan baru bersama, jalan-jalan, kulineran, atau pengalaman baru.
+3. kenangan-3.jpg — Foto candid ketika sedang ngobrol, tertawa, atau saling melihat. Pilih yang terasa natural.
+4. kenangan-4.jpg — Foto saat melakukan kegiatan bersama, misalnya acara, latihan, perjalanan, atau momen keseharian.
+5. kenangan-5.jpg — Foto favorit kalian berdua yang Meta kemungkinan langsung ingat ceritanya.
+
+B. SCRAPBOOK / CERITA
+- story-1.jpg — Foto atau suasana yang mewakili awal perkenalan lewat Merpati Putih.
+- story-2.jpg — Foto yang mewakili tanggal jadian 12 November 2024 atau masa awal kalian resmi bersama. Tidak harus foto yang tepat diambil pada tanggal itu.
+- story-3.jpg — Foto saat kalian melakukan hal baru bersama.
+
+C. FOTO UTAMA KEJUTAN
+- spesial.jpg — Pilih foto terbaik kalian berdua: wajah terlihat jelas, ekspresi natural, tidak terlalu jauh, dan punya kenangan kuat. Ini akan menjadi foto utama di bagian hadiah terakhir.
+
+D. MEMORY PUZZLE (10 foto opsional)
+- puzzle-1.jpg sampai puzzle-10.jpg — Pilih 10 foto berbeda. Bisa berupa close-up wajah, foto berdua, foto saat kegiatan, atau detail tempat/barang yang punya cerita. Foto persegi (rasio 1:1) paling cocok. Boleh memakai salinan/crop dari foto utama jika foto kalian belum banyak.
+
+TIPS MEMILIH FOTO
+- Utamakan foto asli kalian, bukan gambar romantis dari internet.
+- Pilih campuran foto portrait, landscape, candid, dan kegiatan supaya album tidak monoton.
+- Untuk foto tebak kenangan, pilih foto yang ceritanya benar-benar kalian ingat sehingga pertanyaan dan jawabannya bisa dibuat spesifik.
+- Untuk foto spesial, pilih yang paling mewakili kalian, bukan harus foto paling formal.
+- Hindari foto yang terlalu gelap, blur, atau wajahnya terlalu kecil.
+- Potong foto puzzle mendekati persegi; foto scrapbook dan tebak kenangan boleh vertikal atau horizontal.
+- Ubah foto ke JPG/JPEG atau PNG. Hindari HEIC.
+- Rekomendasi ukuran: lebar sekitar 1000 px, usahakan di bawah 400 KB per foto agar cepat dibuka.
+
+CARA MEMASUKKAN FOTO
+1. Ekstrak ZIP project.
+2. Buka folder meta-birthday-adventure/assets/images/.
+3. Salin foto ke folder tersebut.
+4. Ubah nama file sesuai daftar di atas.
+5. Buka birthday-data.js jika ingin mengganti caption, pertanyaan, pilihan jawaban, atau cerita foto.
+6. Jangan bagikan website sebelum mengganti foto placeholder dengan foto asli dan memeriksa jawaban kuis.
+
+CATATAN
+Foto belum disertakan karena belum ada foto pasangan yang diunggah di percakapan ini. File-file foto di atas adalah nama slot yang harus kamu isi dengan foto kalian sendiri.
