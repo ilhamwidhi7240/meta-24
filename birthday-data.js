@@ -79,7 +79,7 @@ window.BIRTHDAY_DATA = {
       {
         question: "Di kegiatan apa kita juga punya cerita bersama?",
         options: ["Pencak silat Merpati Putih", "Paduan suara", "Klub fotografi", "Pramuka"],
-        answer: 1,
+        answer: 0,
         correctFeedback: "Betul. Dari situ cerita kita jalan. 💙"
       },
       {
@@ -157,14 +157,30 @@ window.BIRTHDAY_DATA = {
   },
 
   /* ===================================================================
-     4. LEVEL 3 — CATCH THE HEARTS (arcade)
+     4. LEVEL 3 — TEKA-TEKI SILANG
      =================================================================== */
-  catchHearts: {
-    duration: 35,        // lama permainan dalam detik
-    targetScore: 20,     // skor yang harus dicapai untuk menyelesaikan level
-    goldenChance: 0.12,  // peluang hati emas (bernilai 3 poin). 0 = tidak ada
-    spawnEvery: 0.65,    // jeda munculnya hati (detik). Makin kecil = makin ramai
-    fallSpeed: 1.0       // 1.0 normal. 0.8 = lebih santai, 1.3 = lebih cepat
+  crossword: {
+    title: "Teka-Teki Silang",
+    intro: "Isi teka-teki silang ini. Hampir semua jawabannya tentang kita.",
+
+    // Tiap kata: answer (huruf besar tanpa spasi), row & col (posisi huruf pertama, mulai dari 0),
+    // dir: "A" = mendatar, "D" = menurun, clue = petunjuk.
+    // Kalau mengubah kata, pastikan huruf yang saling bersilangan sama. Kalau bertabrakan,
+    // ada peringatan di konsol browser.
+    words: [
+      { answer: "SAYANG",   row: 0, col: 2, dir: "A", clue: "Panggilanku buat kamu" },
+      { answer: "NOVEMBER", row: 0, col: 6, dir: "D", clue: "Bulan kita resmi bersama (12 ... 2024)" },
+      { answer: "MERPATI",  row: 0, col: 9, dir: "D", clue: "___ Putih, tempat kita pertama kali kenal" },
+      { answer: "SILAT",    row: 1, col: 0, dir: "D", clue: "Pencak ___, olahraga yang kulatih" },
+      { answer: "ILHAM",    row: 2, col: 0, dir: "A", clue: "Nama pacarmu yang bikin website ini" },
+      { answer: "KUCING",   row: 4, col: 3, dir: "D", clue: "Hewan kesukaanku, sekaligus maskot website ini" },
+      { answer: "META",     row: 4, col: 6, dir: "A", clue: "Nama cewek yang lagi ulang tahun (kamu!)" },
+      { answer: "TAHUN",    row: 5, col: 0, dir: "A", clue: "Hari ini umurmu nambah satu ... lagi, jadi 24" },
+      { answer: "CAPIBARA", row: 7, col: 0, dir: "A", clue: "Hewan kesukaanmu yang santai banget" }
+    ],
+
+    reveal: "Semua kata itu cerita kita. Dan masih banyak kata lain yang pengen kutulis bareng kamu. 💙",
+    finishLine: "Semua kata terisi. Kamu memang jago teka-teki 💙"
   },
 
   /* ===================================================================
@@ -194,7 +210,7 @@ window.BIRTHDAY_DATA = {
         question: "Tanggal berapa kita resmi jadian?",
         options: ["12 November 2024", "12 Oktober 2024", "11 November 2024", "12 Desember 2024"],
         answer: 0,
-        story: "12 November 2024. Hari aku akhirnya bisa bilang \"ini pacarku\". Hehe. ❤️"
+        story: "12 November 2024. Hari kita akhirnya saling mengakui perasaan, dan ternyata kita sama-sama suka. ❤️"
       },
       {
         photo: "assets/images/jalan3.jpg",

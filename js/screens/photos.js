@@ -41,8 +41,8 @@
             if (answered) return; answered = true;
             var ok = i === s.answer;
             App.$$('.q-opt', list).forEach(function (k, ki) { k.disabled = true; if (ki === s.answer) k.classList.add('correct'); });
-            if (ok) { score++; b.classList.add('pop-yes'); App.burstAt(b, ['💗', '✨', '📸'], 9); }
-            else b.classList.add('wrong', 'shake');
+            if (ok) { score++; b.classList.add('pop-yes'); App.burstAt(b, ['💗', '✨', '📸'], 9); if (window.Sfx) Sfx.right(); }
+            else { b.classList.add('wrong', 'shake'); if (window.Sfx) Sfx.wrong(); }
             var lines = ok ? G.correctLines : G.wrongLines;
             feedback.innerHTML = '';
             feedback.appendChild(h('div', { class: 'bubble ' + (ok ? 'ok' : 'no') },

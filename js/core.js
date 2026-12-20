@@ -14,7 +14,7 @@
   var NODES = [
     { id: 'quiz',     screen: 'quiz',     emoji: '💭', tag: 'Level 1', title: 'How Well Do You Remember?' },
     { id: 'memory',   screen: 'memory',   emoji: '🃏', tag: 'Level 2', title: 'Memory Puzzle' },
-    { id: 'hearts',   screen: 'hearts',   emoji: '💗', tag: 'Level 3', title: 'Catch The Hearts' },
+    { id: 'crossword', screen: 'crossword', emoji: '✏️', tag: 'Level 3', title: 'Teka-Teki Silang' },
     { id: 'photos',   screen: 'photos',   emoji: '📸', tag: 'Level 4', title: 'Guess Our Memories' },
     { id: 'treasure', screen: 'treasure', emoji: '🗺️', tag: 'Level 5', title: 'Treasure Hunt' },
     { id: 'story',    screen: 'story',    emoji: '📖', tag: 'Bonus',   title: 'Our Little Story' },
@@ -381,6 +381,7 @@
   App.heartPath = heartPath;
 
   App.confetti = function (opts) {
+    if (window.Sfx) Sfx.win();
     if (!cv) return;
     opts = opts || {};
     var n = REDUCED ? 20 : (opts.count || 100);

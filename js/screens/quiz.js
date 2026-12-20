@@ -55,9 +55,11 @@
               score++;
               b.classList.add('pop-yes');
               App.burstAt(b, ['💗', '✨', '🌸'], 9);
+              if (window.Sfx) Sfx.right();
               line = item.q.correctFeedback || App.pick(Q.correctLines && Q.correctLines.length ? Q.correctLines : ['Benar! 💖']);
             } else {
               b.classList.add('wrong', 'shake');
+              if (window.Sfx) Sfx.wrong();
               line = item.q.wrongFeedback || App.pick(Q.wrongLines && Q.wrongLines.length ? Q.wrongLines : ['Belum tepat, tapi tetap sayang 💕']);
             }
             App.$('#q-score', wrap).textContent = '⭐ ' + score;

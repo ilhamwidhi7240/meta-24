@@ -93,6 +93,7 @@
           if (lock || d.open || d.done) return;
           if (!started) { started = true; self.timer = setInterval(tick, 1000); }
           d.open = true; d.el.classList.add('flipped');
+          if (window.Sfx) Sfx.flip();
           if (!first) { first = d; return; }
           moves++; elMoves.textContent = moves;
           var a = first; first = null;
@@ -101,6 +102,7 @@
             found++; elPairs.textContent = found + '/' + pairs;
             setTimeout(function () {
               a.el.classList.add('matched'); d.el.classList.add('matched');
+              if (window.Sfx) Sfx.right();
               App.burstAt(a.el, ['💗', '✨'], 5); App.burstAt(d.el, ['💗', '✨'], 5);
             }, 380);
             if (found === pairs) { clearInterval(self.timer); setTimeout(win, 900); }

@@ -14,7 +14,7 @@ Cuma HTML + CSS + JavaScript biasa. Tanpa login, tanpa database, tanpa backend, 
 | Welcome | Sambutan | Animasi pembuka, "Happy 24th Birthday, Meta!", maskot + kado, pesan singkat dari Ilham |
 | Level 1 | How Well Do You Remember? | Kuis pilihan ganda, skor, feedback lucu |
 | Level 2 | Memory Puzzle | Cocokkan kartu, hitung langkah + waktu, 3 pilihan ukuran, bisa pakai foto sendiri |
-| Level 3 | Catch The Hearts | Arcade: geser keranjang untuk menangkap hati, timer, target skor |
+| Level 3 | Teka-Teki Silang | TTS mini dengan petunjuk personal, papan huruf di layar |
 | Level 4 | Guess Our Memories | Tebak foto polaroid + cerita di baliknya (5 slot, bisa ditambah) |
 | Level 5 | Treasure Hunt | Cari 6 benda di peta mini, tiap benda membuka pesan rahasia, lalu hadiah terakhir |
 | Bonus | Our Little Story | Scrapbook 5 bab + timeline hubungan |
@@ -49,7 +49,7 @@ meta-birthday-adventure/
         ├── map.js          ← peta perjalanan + progres
         ├── quiz.js         ← Level 1
         ├── memory.js       ← Level 2
-        ├── hearts.js       ← Level 3
+        ├── crossword.js    ← Level 3
         ├── photos.js       ← Level 4
         ├── treasure.js     ← Level 5
         ├── story.js        ← Our Little Story
@@ -80,7 +80,7 @@ Aturan kecil biar nggak error:
 | Pertanyaan kuis & jawabannya | `quiz.questions` |
 | Komentar benar/salah yang lucu | `quiz.correctLines`, `quiz.wrongLines` |
 | Foto kartu memory puzzle | `memoryPuzzle.cards` (isi `photo`) |
-| Durasi dan target game hati | `catchHearts` |
+| Kata dan petunjuk teka-teki silang | `crossword` |
 | Foto + pertanyaan + cerita tebak foto | `guessMemories.photos` |
 | Benda tersembunyi + pesan rahasia | `treasureHunt.objects` |
 | Pesan hadiah Treasure Hunt | `treasureHunt.finalGift` |
@@ -193,7 +193,7 @@ Yang kamu butuhkan hanya alamat websitemu dari langkah 5.
 | Foto tidak muncul | Nama file tidak sama persis, ekstensi beda, atau foto berformat HEIC. |
 | Progres hilang | Meta membuka lewat mode **incognito/privat**, atau berpindah alamat website (progres tersimpan per alamat). |
 | Level terkunci padahal sudah main | Level harus diselesaikan berurutan. Pakai `?unlock=all` untuk pratinjau. |
-| Game hati terasa terlalu sulit/mudah | Ubah `duration`, `targetScore`, `fallSpeed`, `spawnEvery` di `catchHearts`. |
+| TTS terlalu sulit/mudah | Ubah `clue` (petunjuk) di `crossword`. Kalau mengganti kata, huruf yang bersilangan harus tetap sama (kalau bertabrakan ada peringatan di konsol browser). |
 | Perubahan tidak muncul setelah deploy | Tunggu 1 sampai 3 menit, lalu hard refresh. |
 
 ---

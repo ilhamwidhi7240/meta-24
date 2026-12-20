@@ -91,6 +91,7 @@
         setTimeout(function () {
           if (!viewer || vi !== my) return;
           v.card.classList.add('flipped');
+          if (window.Sfx) Sfx.flip();
           var r = v.card.getBoundingClientRect();
           App.burst(r.left + r.width / 2, r.top + r.height / 2, ['💗', '💖', '✨'], 12);
           markOpened(my);

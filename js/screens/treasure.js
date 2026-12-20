@@ -63,6 +63,7 @@
         counter.textContent = foundCount + '/' + objects.length;
         hintText.hidden = true;
         App.burstAt(b, ['✨', '💗', '⭐'], 10);
+        if (window.Sfx) Sfx.pickup();
         var all = foundCount === objects.length;
         App.modal({
           className: 'secret',
