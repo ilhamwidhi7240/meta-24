@@ -30,7 +30,7 @@
       function scrapCard(e, i) {
         var card = h('article', { class: 'scrap reveal', style: { '--tilt': (i % 2 ? 1.4 : -1.4) + 'deg', '--d': (i * 90) + 'ms' } },
           h('span', { class: 'tape ' + (i % 2 ? 'tape-lav' : '') }));
-        if (e.photo) card.appendChild(h('div', { class: 'polaroid small' }, h('div', { class: 'polaroid-img' }, App.photo(e.photo, e.title || 'Foto kenangan', ''))));
+        if (e.photo) { var im = App.photo(e.photo, e.title || 'Foto kenangan', ''); im.loading = 'lazy'; card.appendChild(h('div', { class: 'polaroid small' }, h('div', { class: 'polaroid-img' }, im))); }
         if (e.date) card.appendChild(h('span', { class: 'stamp' }, e.date));
         card.appendChild(h('h3', null, e.title || ''));
         card.appendChild(h('p', null, e.text || ''));

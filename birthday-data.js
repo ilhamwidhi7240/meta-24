@@ -168,15 +168,18 @@ window.BIRTHDAY_DATA = {
     // Kalau mengubah kata, pastikan huruf yang saling bersilangan sama. Kalau bertabrakan,
     // ada peringatan di konsol browser.
     words: [
-      { answer: "SAYANG",   row: 0, col: 2, dir: "A", clue: "Panggilanku buat kamu" },
-      { answer: "NOVEMBER", row: 0, col: 6, dir: "D", clue: "Bulan kita resmi bersama (12 ... 2024)" },
-      { answer: "MERPATI",  row: 0, col: 9, dir: "D", clue: "___ Putih, tempat kita pertama kali kenal" },
-      { answer: "SILAT",    row: 1, col: 0, dir: "D", clue: "Pencak ___, olahraga yang kulatih" },
-      { answer: "ILHAM",    row: 2, col: 0, dir: "A", clue: "Nama pacarmu yang bikin website ini" },
-      { answer: "KUCING",   row: 4, col: 3, dir: "D", clue: "Hewan kesukaanku, sekaligus maskot website ini" },
-      { answer: "META",     row: 4, col: 6, dir: "A", clue: "Nama cewek yang lagi ulang tahun (kamu!)" },
-      { answer: "TAHUN",    row: 5, col: 0, dir: "A", clue: "Hari ini umurmu nambah satu ... lagi, jadi 24" },
-      { answer: "CAPIBARA", row: 7, col: 0, dir: "A", clue: "Hewan kesukaanmu yang santai banget" }
+      { answer: "NOVEMBER", row: 0, col: 3, dir: "A", clue: "Bulan ke-(3² + 2) dalam setahun; di bulan ini kita saling mengaku suka" },
+      { answer: "META", row: 0, col: 7, dir: "D", clue: "Namamu; anagramnya TEMA" },
+      { answer: "VEKTOR", row: 1, col: 2, dir: "D", clue: "Besaran yang punya nilai sekaligus arah" },
+      { answer: "ILHAM", row: 2, col: 0, dir: "D", clue: "Namaku; anagramnya LIMAH" },
+      { answer: "SILAT", row: 3, col: 4, dir: "A", clue: "Olahraga bela diri yang punya kategori tanding, tunggal, ganda, dan regu" },
+      { answer: "LIMIT", row: 3, col: 6, dir: "D", clue: "Nilai yang didekati fungsi saat x mendekati suatu titik" },
+      { answer: "KUCING", row: 3, col: 10, dir: "D", clue: "Hewan berkumis yang katanya punya 9 nyawa dan tidur sekitar 16 jam sehari" },
+      { answer: "MATRIKS", row: 5, col: 4, dir: "D", clue: "Susunan bilangan baris-kolom yang punya determinan" },
+      { answer: "MERPATI", row: 6, col: 0, dir: "A", clue: "Burung pembawa pesan zaman dulu, juga lambang perguruan tempat kita bertemu" },
+      { answer: "TAHUN", row: 7, col: 6, dir: "A", clue: "Satuan waktu; 1 ... kabisat punya 366 hari" },
+      { answer: "CAPIBARA", row: 9, col: 1, dir: "A", clue: "Pengerat terbesar di dunia yang suka berendam dan dijuluki \"raja santai\"" },
+      { answer: "SAYANG", row: 11, col: 4, dir: "A", clue: "Dalam bahasa Inggris \"darling\"; panggilanku buat kamu" }
     ],
 
     reveal: "Semua kata itu cerita kita. Dan masih banyak kata lain yang pengen kutulis bareng kamu. 💙",
@@ -405,6 +408,71 @@ window.BIRTHDAY_DATA = {
             text: "Fotonya mungkin nggak sempurna, tapi justru karena itu aku suka. Kita berdua, apa adanya, di tengah liburan.",
             photo: "assets/images/cermin.jpg"
           }
+        ]
+      },
+      {
+        id: "gal1", emoji: "🍜", title: "Our Makan-Makan",
+        intro: "Kita ini pasangan yang paling sering ketemu di meja makan.",
+        entries: [
+          { date: "Makan-Makan", title: "Mie ayam, lagi", text: "Selfie berdua di warung terbuka. Kayaknya mie ayam memang tempat favorit kita.", photo: "assets/images/mieayam2.jpg" },
+          { date: "Makan-Makan", title: "Meja penuh makanan", text: "Kamu duduk manis di depan makanan yang udah siap disantap.", photo: "assets/images/jalan2.jpg" },
+          { date: "Makan-Makan", title: "Piring pink kamu", text: "Piringnya pink, kamu juga manis. Cocok.", photo: "assets/images/makan2.jpg" },
+          { date: "Makan-Makan", title: "Makan lagi, tentu saja", text: "Kamu dan makananmu. Hubungan yang sudah teruji.", photo: "assets/images/makan4.jpg" },
+          { date: "Makan-Makan", title: "Makan sambil senyum", text: "Kamu kalau makan kelihatan senang banget, dan itu menular.", photo: "assets/images/makan5.jpg" },
+          { date: "Makan-Makan", title: "Satu foto, satu suapan", text: "Aku suka banget ambil foto kamu pas lagi makan. Natural, nggak dibuat-buat.", photo: "assets/images/makan6.jpg" },
+          { date: "Makan-Makan", title: "Pesenan kita datang", text: "Foto ini artinya satu: lapar sudah selesai.", photo: "assets/images/makan7.jpg" },
+          { date: "Makan-Makan", title: "Makan bareng, selfie bareng", text: "Kita berdua nyempetin foto dulu sebelum makanannya habis.", photo: "assets/images/makan8.jpg" },
+          { date: "Makan-Makan", title: "Makan siang kamu", text: "Makan siangnya kelihatan enak, tapi yang bikin aku senyum tetap kamunya.", photo: "assets/images/makan9.jpg" },
+          { date: "Makan-Makan", title: "Lagi lahap", text: "Kalau kamu sudah makan, jangan diganggu. Aku tahu.", photo: "assets/images/makan10.jpg" },
+          { date: "Makan-Makan", title: "Satu lagi dari meja makan", text: "Koleksi foto makan kamu banyak banget. Dan aku nggak mau berhenti nambah.", photo: "assets/images/makan11.jpg" },
+          { date: "Makan-Makan", title: "Jajan di pinggir jalan", text: "Duduk santai di bangku dekat jalan, bendera merah putih di belakang.", photo: "assets/images/jajan.jpg" },
+          { date: "Makan-Makan", title: "Kamu di dapur", text: "Kamu lagi masak. Aku cuma bagian nungguin dan nyicip.", photo: "assets/images/buatmakan.jpg" },
+          { date: "Makan-Makan", title: "Masak lagi", text: "Kamu serius banget di dapur. Hasilnya selalu bikin aku nambah.", photo: "assets/images/buatmakan2.jpg" }
+        ]
+      },
+      {
+        id: "gal2", emoji: "😴", title: "Our Sleepy Meta",
+        intro: "Kamu manis banget waktu tidur, meski kamu mungkin nggak mau tahu aku punya fotonya.",
+        entries: [
+          { date: "Sleepy Meta", title: "Ketiduran di meja", text: "Capek kayaknya, sampai tidurnya nggak pilih tempat.", photo: "assets/images/tidur1.jpg" },
+          { date: "Sleepy Meta", title: "Tidur lagi", text: "Aku diam-diam foto, soalnya terlalu lucu kalau dilewatkan.", photo: "assets/images/tidur2.jpg" },
+          { date: "Sleepy Meta", title: "Pulas banget", text: "Tenang banget mukanya. Jangan dibangunin dulu.", photo: "assets/images/tidur3.jpg" },
+          { date: "Sleepy Meta", title: "Di sofa", text: "Sofa jadi tempat tidur favoritmu.", photo: "assets/images/tidur4.jpg" },
+          { date: "Sleepy Meta", title: "Nyenyak", text: "Kalau kamu tidur, dunia ikut tenang.", photo: "assets/images/tidur5.jpg" },
+          { date: "Sleepy Meta", title: "Masih tidur", text: "Iya, ini juga kamu lagi tidur. Aku punya banyak.", photo: "assets/images/tidur6.jpg" },
+          { date: "Sleepy Meta", title: "Tidur yang terakhir", text: "Koleksi tidurmu lengkap. Kamu nggak boleh protes.", photo: "assets/images/tidur7.jpg" },
+          { date: "Sleepy Meta", title: "Tidur di atas aku", text: "Kamu ketiduran bersandar padaku. Aku nggak berani gerak sama sekali.", photo: "assets/images/sakit2.jpg" },
+          { date: "Sleepy Meta", title: "Lagi nggak enak badan", text: "Kamu rebahan sambil lihat kamera. Cepat sembuh ya, aku di sini.", photo: "assets/images/sakit.jpg" },
+          { date: "Sleepy Meta", title: "Capek habis kegiatan", text: "Duduk di lantai dengan seragam putih. Kamu hebat sudah berjuang.", photo: "assets/images/capek.jpg" },
+          { date: "Sleepy Meta", title: "Rebahan sambil pegang kamera", text: "Capek, tapi masih sempat pegang kamera. Dasar kamu.", photo: "assets/images/capek2.jpg" },
+          { date: "Sleepy Meta", title: "Capek, tapi ada bubur", text: "Mukanya lelah, tapi buburnya pink. Semoga bikin kamu semangat lagi.", photo: "assets/images/capek3.jpg" }
+        ]
+      },
+      {
+        id: "gal3", emoji: "😤", title: "Our Lucu-Lucuan",
+        intro: "Banyak sisi kamu yang cuma aku yang tahu, dan semuanya lucu.",
+        entries: [
+          { date: "Lucu-Lucuan", title: "Muka lucumu", text: "Gaya pakai baju pink sambil bikin ekspresi begitu. Aku nggak kuat.", photo: "assets/images/lucu.jpg" },
+          { date: "Lucu-Lucuan", title: "Ngambek sembunyi muka", text: "Kamu ngambek sambil sembunyi. Malah makin gemas.", photo: "assets/images/marah1.jpg" },
+          { date: "Lucu-Lucuan", title: "Ngambek, tapi tetap selfie", text: "Mukanya ngambek, tapi tetap mau foto bareng. Aku suka.", photo: "assets/images/marah2.jpg" },
+          { date: "Lucu-Lucuan", title: "Ditutupin bantal", text: "Muka ditutup bantal. Aku tahu kamu mau diajak baikan.", photo: "assets/images/marah3.jpg" },
+          { date: "Lucu-Lucuan", title: "Santai di sofa", text: "Baju oranye, duduk santai. Kamu kelihatan nyaman banget.", photo: "assets/images/random.jpg" },
+          { date: "Lucu-Lucuan", title: "Selfie dekat", text: "Foto dekat yang aku suka. Kamu cantik banget dari sudut mana pun.", photo: "assets/images/random1.jpg" },
+          { date: "Lucu-Lucuan", title: "Berdua di sofa", text: "Foto biasa, tapi aku suka karena kita kelihatan tenang.", photo: "assets/images/random2.jpg" },
+          { date: "Lucu-Lucuan", title: "Dekat dinding tanaman", text: "Pakai hitam-hitam, di depan dinding tanaman. Gayamu bagus.", photo: "assets/images/jalan1.jpg" }
+        ]
+      },
+      {
+        id: "gal4", emoji: "🎒", title: "Our Dulu & Sekarang",
+        intro: "Dari awal sampai sekarang, aku senang kita tumbuh bareng.",
+        entries: [
+          { date: "Dulu & Sekarang", title: "Awal kita kenal", text: "Di bawah spanduk MPLS, pakai seragam putih. Waktu itu belum kebayang kita bakal sampai sini.", photo: "assets/images/awalkenalan1.jpg" },
+          { date: "Dulu & Sekarang", title: "Awal kita pacaran", text: "Selfie dekat di atas sofa merah bermotif. Awal yang manis.", photo: "assets/images/awalpacaran1.jpg" },
+          { date: "Dulu & Sekarang", title: "Seragam sekolah", text: "Kita foto pakai seragam. Ada rasa nostalgia di foto ini.", photo: "assets/images/sekolah.jpg" },
+          { date: "Dulu & Sekarang", title: "Pakai batik", text: "Selfie berdua pakai batik, dengan dinding hijau di belakang.", photo: "assets/images/sekolah2.jpg" },
+          { date: "Dulu & Sekarang", title: "Pramuka bareng", text: "Berseragam pramuka berdua. Siap, Bu.", photo: "assets/images/pramuka.jpg" },
+          { date: "Dulu & Sekarang", title: "Selfie batik", text: "Satu lagi foto berdua pakai batik. Kamu nggak berubah, tetap bikin aku senyum.", photo: "assets/images/puzzle1.jpg" },
+          { date: "Dulu & Sekarang", title: "Dekat danau", text: "Pakai jaket biru, di tepi air. Anginnya adem, apalagi kalau sama kamu.", photo: "assets/images/olahraga1.jpg" }
         ]
       },
       {
