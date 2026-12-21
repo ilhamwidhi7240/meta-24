@@ -354,19 +354,19 @@ window.BIRTHDAY_DATA = {
           {
             date: "Makan bareng",
             title: "Makan sama kamu itu seru",
-            text: "Makan sama kamu nggak pernah cuma soal makanannya. Ada ngobrol, ada bercanda, ada foto yang kuambil diem-diem.",
+            text: "Makan sama kamu nggak pernah cuma soal makanannya. Ada ngobrol, ada bercanda, ada foto yang kuambil.",
             photo: "assets/images/makan12.jpg"
           },
           {
             date: "Semangkuk mie ayam",
             title: "Tempat makan favorit kita",
-            text: "Tempatnya biasa, duduknya seadanya, tapi ada kamu di depanku. Itu udah cukup bikin harinya enak.",
+            text: "Tempatnya biasa, duduknya seadanya, tapi ada kamu di depan atau samping ku. Itu udah cukup bikin makan dan hari enak.",
             photo: "assets/images/mieayam1.jpg"
           },
           {
             date: "Olahraga bareng",
             title: "Gerak bareng, senyum bareng",
-            text: "Aku kan pelatih silat, jadi gerak sama keringetan udah biasa. Tapi olahraga bareng kamu rasanya beda, lebih seru.",
+            text: "Aku kalau olahraga sendiri itu males. Tapi olahraga bareng kamu rasanya beda, lebih seru.",
             photo: "assets/images/olahraga2.jpg"
           },
           {
@@ -415,17 +415,17 @@ window.BIRTHDAY_DATA = {
         intro: "Kita ini pasangan yang paling sering ketemu di meja makan.",
         entries: [
           { date: "Makan-Makan", title: "Mie ayam, lagi", text: "Selfie berdua di warung terbuka. Kayaknya mie ayam memang tempat favorit kita.", photo: "assets/images/mieayam2.jpg" },
-          { date: "Makan-Makan", title: "Meja penuh makanan", text: "Kamu duduk manis di depan makanan yang udah siap disantap.", photo: "assets/images/jalan2.jpg" },
+          { date: "Makan-Makan", title: "Makan ramen", text: "Kamu duduk manis di depan makanan yang udah siap disantap.", photo: "assets/images/jalan2.jpg" },
           { date: "Makan-Makan", title: "Piring pink kamu", text: "Piringnya pink, kamu juga manis. Cocok.", photo: "assets/images/makan2.jpg" },
-          { date: "Makan-Makan", title: "Makan lagi, tentu saja", text: "Kamu dan makananmu. Hubungan yang sudah teruji.", photo: "assets/images/makan4.jpg" },
+          { date: "Makan-Makan", title: "Makan lagi, tentu saja", text: "Kamu dan makananmu. Nasi Goreng Enak.", photo: "assets/images/makan4.jpg" },
           { date: "Makan-Makan", title: "Makan sambil senyum", text: "Kamu kalau makan kelihatan senang banget, dan itu menular.", photo: "assets/images/makan5.jpg" },
           { date: "Makan-Makan", title: "Satu foto, satu suapan", text: "Aku suka banget ambil foto kamu pas lagi makan. Natural, nggak dibuat-buat.", photo: "assets/images/makan6.jpg" },
-          { date: "Makan-Makan", title: "Pesenan kita datang", text: "Foto ini artinya satu: lapar sudah selesai.", photo: "assets/images/makan7.jpg" },
+          { date: "Makan-Makan", title: "Makan bekal", text: "Foto ini artinya satu: love uuuu.", photo: "assets/images/makan7.jpg" },
           { date: "Makan-Makan", title: "Makan bareng, selfie bareng", text: "Kita berdua nyempetin foto dulu sebelum makanannya habis.", photo: "assets/images/makan8.jpg" },
           { date: "Makan-Makan", title: "Makan siang kamu", text: "Makan siangnya kelihatan enak, tapi yang bikin aku senyum tetap kamunya.", photo: "assets/images/makan9.jpg" },
           { date: "Makan-Makan", title: "Lagi lahap", text: "Kalau kamu sudah makan, jangan diganggu. Aku tahu.", photo: "assets/images/makan10.jpg" },
-          { date: "Makan-Makan", title: "Satu lagi dari meja makan", text: "Koleksi foto makan kamu banyak banget. Dan aku nggak mau berhenti nambah.", photo: "assets/images/makan11.jpg" },
-          { date: "Makan-Makan", title: "Jajan di pinggir jalan", text: "Duduk santai di bangku dekat jalan, bendera merah putih di belakang.", photo: "assets/images/jajan.jpg" },
+          { date: "Makan-Makan", title: "Satu lagi dari meja makan", text: "MM kenyang.", photo: "assets/images/makan11.jpg" },
+          { date: "Makan-Makan", title: "Jajan di pinggir jalan", text: "Duduk santai di bangku dekat jalan.", photo: "assets/images/jajan.jpg" },
           { date: "Makan-Makan", title: "Kamu di dapur", text: "Kamu lagi masak. Aku cuma bagian nungguin dan nyicip.", photo: "assets/images/buatmakan.jpg" },
           { date: "Makan-Makan", title: "Masak lagi", text: "Kamu serius banget di dapur. Hasilnya selalu bikin aku nambah.", photo: "assets/images/buatmakan2.jpg" }
         ]
@@ -437,29 +437,29 @@ window.BIRTHDAY_DATA = {
           { date: "Sleepy Meta", title: "Ketiduran di meja", text: "Capek kayaknya, sampai tidurnya nggak pilih tempat.", photo: "assets/images/tidur1.jpg" },
           { date: "Sleepy Meta", title: "Tidur lagi", text: "Aku diam-diam foto, soalnya terlalu lucu kalau dilewatkan.", photo: "assets/images/tidur2.jpg" },
           { date: "Sleepy Meta", title: "Pulas banget", text: "Tenang banget mukanya. Jangan dibangunin dulu.", photo: "assets/images/tidur3.jpg" },
-          { date: "Sleepy Meta", title: "Di sofa", text: "Sofa jadi tempat tidur favoritmu.", photo: "assets/images/tidur4.jpg" },
-          { date: "Sleepy Meta", title: "Nyenyak", text: "Kalau kamu tidur, dunia ikut tenang.", photo: "assets/images/tidur5.jpg" },
+          { date: "Sleepy Meta", title: "Di tekel", text: "Tempat tidur favoritku dan kamu.", photo: "assets/images/tidur4.jpg" },
+          { date: "Sleepy Meta", title: "Nyenyak", text: "Kalau kamu tidur, aku suka lihat.", photo: "assets/images/tidur5.jpg" },
           { date: "Sleepy Meta", title: "Masih tidur", text: "Iya, ini juga kamu lagi tidur. Aku punya banyak.", photo: "assets/images/tidur6.jpg" },
           { date: "Sleepy Meta", title: "Tidur yang terakhir", text: "Koleksi tidurmu lengkap. Kamu nggak boleh protes.", photo: "assets/images/tidur7.jpg" },
           { date: "Sleepy Meta", title: "Tidur di atas aku", text: "Kamu ketiduran bersandar padaku. Aku nggak berani gerak sama sekali.", photo: "assets/images/sakit2.jpg" },
           { date: "Sleepy Meta", title: "Lagi nggak enak badan", text: "Kamu rebahan sambil lihat kamera. Cepat sembuh ya, aku di sini.", photo: "assets/images/sakit.jpg" },
-          { date: "Sleepy Meta", title: "Capek habis kegiatan", text: "Duduk di lantai dengan seragam putih. Kamu hebat sudah berjuang.", photo: "assets/images/capek.jpg" },
-          { date: "Sleepy Meta", title: "Rebahan sambil pegang kamera", text: "Capek, tapi masih sempat pegang kamera. Dasar kamu.", photo: "assets/images/capek2.jpg" },
-          { date: "Sleepy Meta", title: "Capek, tapi ada bubur", text: "Mukanya lelah, tapi buburnya pink. Semoga bikin kamu semangat lagi.", photo: "assets/images/capek3.jpg" }
+          { date: "Sleepy Meta", title: "Capek habis kegiatan", text: "Duduk di lantai dengan seragam MP. Kamu hebat sudah berjuang.", photo: "assets/images/capek.jpg" },
+          { date: "Sleepy Meta", title: "Rebahan sambil pegang HP", text: "Capek, tapi masih sempat pegang HP. Dasar kamu.", photo: "assets/images/capek2.jpg" },
+          { date: "Sleepy Meta", title: "Capek, tapi ada ES", text: "Mukanya lelah, tapi ES nya pink. Semoga bikin kamu semangat lagi.", photo: "assets/images/capek3.jpg" }
         ]
       },
       {
         id: "gal3", emoji: "😤", title: "Our Lucu-Lucuan",
         intro: "Banyak sisi kamu yang cuma aku yang tahu, dan semuanya lucu.",
         entries: [
-          { date: "Lucu-Lucuan", title: "Muka lucumu", text: "Gaya pakai baju pink sambil bikin ekspresi begitu. Aku nggak kuat.", photo: "assets/images/lucu.jpg" },
+          { date: "Lucu-Lucuan", title: "Muka lucumu", text: "Ini foto kamu habis wisuda.", photo: "assets/images/lucu.jpg" },
           { date: "Lucu-Lucuan", title: "Ngambek sembunyi muka", text: "Kamu ngambek sambil sembunyi. Malah makin gemas.", photo: "assets/images/marah1.jpg" },
           { date: "Lucu-Lucuan", title: "Ngambek, tapi tetap selfie", text: "Mukanya ngambek, tapi tetap mau foto bareng. Aku suka.", photo: "assets/images/marah2.jpg" },
           { date: "Lucu-Lucuan", title: "Ditutupin bantal", text: "Muka ditutup bantal. Aku tahu kamu mau diajak baikan.", photo: "assets/images/marah3.jpg" },
-          { date: "Lucu-Lucuan", title: "Santai di sofa", text: "Baju oranye, duduk santai. Kamu kelihatan nyaman banget.", photo: "assets/images/random.jpg" },
+          { date: "Lucu-Lucuan", title: "Santai di sofa", text: "Baju oranye, duduk santai minum ES degan. Kamu kelihatan nyaman banget.", photo: "assets/images/random.jpg" },
           { date: "Lucu-Lucuan", title: "Selfie dekat", text: "Foto dekat yang aku suka. Kamu cantik banget dari sudut mana pun.", photo: "assets/images/random1.jpg" },
           { date: "Lucu-Lucuan", title: "Berdua di sofa", text: "Foto biasa, tapi aku suka karena kita kelihatan tenang.", photo: "assets/images/random2.jpg" },
-          { date: "Lucu-Lucuan", title: "Dekat dinding tanaman", text: "Pakai hitam-hitam, di depan dinding tanaman. Gayamu bagus.", photo: "assets/images/jalan1.jpg" }
+          { date: "Lucu-Lucuan", title: "Makan Steak Steak an", text: "Pakai hitam-hitam, Makan Steak Steakan. Gayamu bagus.", photo: "assets/images/jalan1.jpg" }
         ]
       },
       {
@@ -467,12 +467,12 @@ window.BIRTHDAY_DATA = {
         intro: "Dari awal sampai sekarang, aku senang kita tumbuh bareng.",
         entries: [
           { date: "Dulu & Sekarang", title: "Awal kita kenal", text: "Di bawah spanduk MPLS, pakai seragam putih. Waktu itu belum kebayang kita bakal sampai sini.", photo: "assets/images/awalkenalan1.jpg" },
-          { date: "Dulu & Sekarang", title: "Awal kita pacaran", text: "Selfie dekat di atas sofa merah bermotif. Awal yang manis.", photo: "assets/images/awalpacaran1.jpg" },
-          { date: "Dulu & Sekarang", title: "Seragam sekolah", text: "Kita foto pakai seragam. Ada rasa nostalgia di foto ini.", photo: "assets/images/sekolah.jpg" },
+          { date: "Dulu & Sekarang", title: "Awal kita pacaran", text: "Selfie dekat di atas sofa merah bermotif favorit kita. Awal yang manis.", photo: "assets/images/awalpacaran1.jpg" },
+          { date: "Dulu & Sekarang", title: "Seragam sekolah", text: "Kita foto pakai seragam hari selasa.", photo: "assets/images/sekolah.jpg" },
           { date: "Dulu & Sekarang", title: "Pakai batik", text: "Selfie berdua pakai batik, dengan dinding hijau di belakang.", photo: "assets/images/sekolah2.jpg" },
-          { date: "Dulu & Sekarang", title: "Pramuka bareng", text: "Berseragam pramuka berdua. Siap, Bu.", photo: "assets/images/pramuka.jpg" },
-          { date: "Dulu & Sekarang", title: "Selfie batik", text: "Satu lagi foto berdua pakai batik. Kamu nggak berubah, tetap bikin aku senyum.", photo: "assets/images/puzzle1.jpg" },
-          { date: "Dulu & Sekarang", title: "Dekat danau", text: "Pakai jaket biru, di tepi air. Anginnya adem, apalagi kalau sama kamu.", photo: "assets/images/olahraga1.jpg" }
+          { date: "Dulu & Sekarang", title: "Pramuka bareng", text: "Berseragam pramuka berdua. Kamu sangat cocok dan cantik sekali.", photo: "assets/images/pramuka.jpg" },
+          { date: "Dulu & Sekarang", title: "Surabaya", text: "Satu lagi foto berdua pakai batik. Kamu nggak berubah, tetap bikin aku senyum ini momen favoritku.", photo: "assets/images/puzzle1.jpg" },
+          { date: "Dulu & Sekarang", title: "Jalan jalan pagi", text: "Pakai jaket biru, di tepi air. Anginnya adem, apalagi kalau sama kamu.", photo: "assets/images/olahraga1.jpg" }
         ]
       },
       {
@@ -540,9 +540,9 @@ window.BIRTHDAY_DATA = {
       greeting: "Untuk Meta,",
       paragraphs: [
         "Selamat ulang tahun yang ke-24, Meta. ❤️ Aku bikin petualangan kecil ini biar hari spesialmu ada yang beda. Mungkin sederhana, tapi tiap bagiannya kubikin sambil mikirin kamu.",
-        "Aku masih sering inget, kita pertama kenal lewat Merpati Putih. Terus 12 November 2024 kita resmi mulai jadi kita. Sejak itu banyak banget hari yang kita lewatin. Hampir semuanya berkesan buatku, apalagi pas kita nyobain hal baru bareng.",
+        "Aku masih sering inget, kita pertama kenal lewat Merpati Putih. Terus 12 November 2024 kita resmi mulai jadian . Sejak itu banyak banget hari yang kita lewatin. Hampir semuanya berkesan buatku, apalagi pas kita nyobain hal baru bareng.",
         "Banyak yang aku suka dari kamu. Kamu suka cerita ke aku, kamu sayang banget sama anak kecil, dan aku selalu kagum sama pinternya kamu. Aku emang nggak jago ngomongin ini langsung, tapi semua itu bikin aku makin sayang. Di umur 24 ini aku cuma pengen kamu sehat, bahagia, dan berani ngejar yang kamu mau.",
-        "Makasih ya udah jadi temen cerita, temen nyobain hal baru, dan orang yang bikin banyak hal terasa berarti. Aku pengen kita masih punya banyak waktu buat ketawa, jalan-jalan, dan bikin kenangan baru. Selamat menikmati harimu, Sayang. Semua ini kubikin khusus buat kamu."
+        "Makasih ya udah jadi temen cerita, temen nyobain hal baru, dan orang yang bikin banyak hal terasa berarti. Aku pengen kita masih punya banyak waktu buat ketawa, jalan-jalan, dan bikin kenangan baru. Selamat menikmati harimu, Sayang. Semua ini kubikin khusus buat kamu love uuuu."
       ],
       closing: "Dari aku,",
       signature: "Ilham"
