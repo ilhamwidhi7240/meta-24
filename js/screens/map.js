@@ -94,7 +94,33 @@
         h('p', { class: 'foot-note' }, 'Progres tersimpan otomatis di HP-mu 💾')
       );
 
-      root.appendChild(h('div', { class: 'map-wrap' }, head, board, foot));
+      /* video di bawah peta (opsional, diatur di birthday-data.js -> video) */
+      var V = App.data.video, vid = null;
+      if (V && V.youtube) {
+        /* video YouTube (Tidak publik): isi V.youtube dengan link atau ID videonya */
+        var m = String(V.youtube).match(/(?:youtu\.be\/|v=|embed\/|shorts\/)([\w-]{11})/), yid = m ? m[1] : String(V.youtube).trim();
+        var fr = h('iframe', { class: 'yt-frame', title: V.title || 'Video', allowfullscreen: true, loading: 'lazy' });
+        fr.setAttribute('allow', 'accelerometer; encrypted-media; picture-in-picture; fullscreen');
+        fr.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+        fr.src = 'https://www.youtube-nocookie.com/embed/' + yid + '?rel=0&playsinline=1';
+        vid = h('section', { class: 'map-video' }, h('h3', null, V.title || 'Video'), V.text ? h('p', null, V.text) : null, fr);
+      } else if (V && V.src) {
+        var mutedByVideo = false;
+        var v = h('video', { controls: true, playsinline: true, preload: 'metadata', poster: V.poster || '' });
+        v.setAttribute('playsinline', '');
+        v.src = V.src;
+        v.addEventListener('error', function () { if (vid && vid.parentNode) vid.parentNode.removeChild(vid); });
+        v.addEventListener('play', function () {
+          if (window.Music && !Music.isMuted()) { Music.toggle(); mutedByVideo = true; }
+        });
+        function resume() { if (mutedByVideo && window.Music && Music.isMuted()) Music.toggle(); mutedByVideo = false; }
+        v.addEventListener('pause', resume); v.addEventListener('ended', resume);
+        vid = h('section', { class: 'map-video' },
+          h('h3', null, V.title || 'Video'),
+          V.text ? h('p', null, V.text) : null, v);
+      }
+
+      root.appendChild(h('div', { class: 'map-wrap' }, head, board, vid, foot));
 
       if (frontier && targetEl) {
         setTimeout(function () {
